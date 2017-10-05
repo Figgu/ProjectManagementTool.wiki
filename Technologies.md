@@ -1,13 +1,13 @@
-Iteration 1:
-- WPF-Client
-- Android App
-- SQL-Database
-
-Iteration 2:
-- WCF-Webservice
+Technologies we are probably going to use for the ProjectManagementTool:
+- C# WPF-Client with Visual Studio
+- Java Android App with Android Studio
+- JUnit-Test for the Java Android App
+- SQL-Database 
+- Oracle Spatial (Saves where projects got created)
+- PL/SQL (Triggers)
+- WCF-Webservice 
 - Entity Framework
+- MongoDB (Saves description its files)
 
-Iteration 3:
-- MongoDB
 
 
