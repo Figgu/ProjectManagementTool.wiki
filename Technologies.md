@@ -7,7 +7,7 @@ Technologies we are probably going to use for the ProjectManagementTool:
 - PL/SQL (Triggers)
 - WCF-Webservice 
 - Entity Framework
-- MongoDB (Saves description its files)
-
+- MongoDB (Saves description of project in its files)
+- JPA (maybe)
 
 
